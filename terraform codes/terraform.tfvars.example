@@ -1,0 +1,9 @@
+aws_region      = "us-east-1"
+project_name    = "eft-terraform"
+instance_type   = "t2.micro"
+
+# Reemplaza por tu IP pública para limitar SSH.
+# Ejemplo: "200.10.20.30/32"
+allowed_ssh_cidr = "0.0.0.0/0"
+
+web_page_text = "Terraform funciona en AWS Academy Learner Lab"
