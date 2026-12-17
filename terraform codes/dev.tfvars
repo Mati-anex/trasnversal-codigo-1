@@ -1,9 +1,0 @@
-environment        = "dev"
-empresa            = "empresa"
-proyecto           = "plataforma"
-integrantes        = ["Mauricio Sanguesa", "Matías Anex"]
-vpc_cidr           = "10.0.0.0/16"
-cantidad_zonas     = 2
-crear_subred_datos = false
-conservar_datos    = true
-snapshot_restauracion = null
