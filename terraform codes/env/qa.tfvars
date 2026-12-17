@@ -1,0 +1,11 @@
+environment          = "qa"
+region               = "us-east-1"
+empresa              = "Mati Cloud"
+proyecto             = "Plataforma Web"
+integrantes          = ["Matias Anex"]
+vpc_cidr             = "10.40.0.0/16"
+cantidad_servidores  = 2
+tipo_instancia       = "t2.micro"
+mi_ip_cidr           = "10.199.7.219/32"
+crear_alb            = true
+crear_rds            = false

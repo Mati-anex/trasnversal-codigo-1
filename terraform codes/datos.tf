@@ -1,0 +1,26 @@
+data "aws_availability_zones" "disponibles" {
+  state = "available"
+}
+
+data "aws_region" "actual" {}
+
+# AMI oficial Ubuntu 22.04 LTS de Canonical.
+data "aws_ami" "ubuntu" {
+  most_recent = true
+  owners      = ["099720109477"]
+
+  filter {
+    name   = "name"
+    values = ["ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-*"]
+  }
+
+  filter {
+    name   = "architecture"
+    values = ["x86_64"]
+  }
+
+  filter {
+    name   = "virtualization-type"
+    values = ["hvm"]
+  }
+}

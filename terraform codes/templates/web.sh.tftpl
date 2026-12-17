@@ -1,0 +1,17 @@
+#!/bin/bash
+set -eux
+apt-get update -y
+apt-get install -y nginx
+cat > /var/www/html/index.html <<HTML
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>${proyecto}</title></head>
+<body style="font-family:Arial,sans-serif;margin:3rem">
+<h1>${proyecto}</h1>
+<p>Ambiente: ${ambiente}</p>
+<p>Integrantes: ${integrantes}</p>
+<p>Servidor: $(hostname)</p>
+</body>
+</html>
+HTML
+systemctl enable --now nginx
